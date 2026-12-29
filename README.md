@@ -143,8 +143,9 @@ details worth stealing:
 
 Three things. None touch your modules.
 
-**1. Apply the plugin to the root project** (version `0.4.1` — the latest on the Gradle
-Plugin Portal; bump only after confirming a newer one resolves):
+**1. Apply the plugin to the root project.** This example uses Shardwise `0.4.1`
+on JDK 17. To reproduce the benchmark, keep that version. For a new installation,
+see the [current installation guide](https://github.com/micschr0/gradle-test-shard-plugin/blob/main/docs/install.md).
 
 ```kotlin
 // build.gradle.kts
